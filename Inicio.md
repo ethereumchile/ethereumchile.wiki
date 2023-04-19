@@ -1,0 +1,1 @@
+Bienvenid@ al wiki de la Comunidad Ethereum Chile!
